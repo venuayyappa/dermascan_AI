@@ -8,19 +8,19 @@ This project was developed as part of the **Mini Project (ISP67)** at **Ramaiah 
 
 ---
 
-## 📌 Features  
-- 🔍 Binary classification: Benign vs Malignant  
-- 🧠 Hybrid Model: CNN + CTRNN + ResNet-18  
-- 🖼️ Image preprocessing (resize, normalization, augmentation)  
-- 📊 Evaluation metrics: Accuracy, Precision, Recall, F1-score  
-- 🧪 Tested on HAM10000 dataset  
-- 🌐 Flask-based web deployment (upload or camera input)  
-- ⚡ Real-time prediction (<1 second per image)  
-- 🔒 Secure image handling (AES-256)
+## Features  
+- Binary classification: Benign vs Malignant  
+- Hybrid Model: CNN + CTRNN + ResNet-18  
+- Image preprocessing (resize, normalization, augmentation)  
+- Evaluation metrics: Accuracy, Precision, Recall, F1-score  
+- Tested on HAM10000 dataset  
+- Flask-based web deployment (upload or camera input)  
+- Real-time prediction (<1 second per image)  
+- Secure image handling (AES-256)
 
 ---
 
-## 🧬 System Architecture  
+## System Architecture  
 The hybrid pipeline includes:
 1. **CNN Module** – Extracts spatial lesion features  
 2. **CTRNN Module** – Captures sequential/temporal patterns  
@@ -30,7 +30,7 @@ The hybrid pipeline includes:
 
 ---
 
-## 📚 Dataset  
+## Dataset  
 The project uses the **HAM10000 dermoscopic image dataset**.
 
 Binary class grouping:
@@ -43,7 +43,7 @@ Class imbalance handled using:
 
 ---
 
-## ⚙️ Requirements  
+## Requirements  
 
 ### **Hardware**
 - Intel i5 / Ryzen 5 or higher  
@@ -60,9 +60,3 @@ Class imbalance handled using:
 
 ---
 
-## 🚀 Installation
-
-### 1️⃣ Clone the repository  
-```bash
-git clone https://github.com/venuayyappa/dermascan_AI.git
-cd dermascan_AI
